@@ -142,112 +142,90 @@
         </div>
     </section>
     <!-- start of collection -->
-    <section class="bg-secondary collection py-4" id="collection">
-    <div class="container-fluid">
-        <div class="row text-white text-center">
-            <div class="col m-4">
-                <h1 class="display-4 m-4">Happy Customers</h1>
-                <div class="underline mb-4"></div>
-                <p class="lead">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
-                    et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-                    aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                    cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                    culpa qui officia deserunt mollit anim id est laborum.
-                </p>
+ <!-- collection -->
+    <section class="bg-secondary py-4" id="collection">
+        <div class="container-fluid">
+            <!-- title -->
+            <div class="row text-white text-center">
+                <div class="col m-4">
+                    <h1 class="display-4 mb-5">
+                        Collection
+                    </h1>
+                    <div class="underline mb-4">
+                    </div>
+                    <p class="lead">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum fugit mollitia perspiciatis
+                        provident, officia in veniam ratione maxime omnis eligendi aliquam ducimus id placeat nostrum,
+                        nulla impedit veritatis odio atque.
+                    </p>
+                </div>
             </div>
-        </div>
-        <div class="row">
-            <div class="col-md-6 mx-auto">
-                <div class="customer-carousel1 carousel slide" data-ride="carousel">
-                    <ol class="carousel-indicators">
-                        <li data-target="#carousel-carousel1" data-slide-to="0" class="active"></li>
-                        <li data-target="#carousel-carousel1" data-slide-to="1"></li>
-                        <li data-target="#carousel-carousel1" data-slide-to="2"></li>
-                    </ol>
-                    <div class="carousel-inner">
-                        <div class="carousel-item active text-center">
-                            <img src="https://placehold.co/140x200" class="img-fluid rounded-circle m-5" width="150"
-                                alt="Customer">
-                            <blockquote class="blockquote text-white">
-                                <p class="mb-5">
-                                    It is a long established fact that a reader will be distracted by the readable
-                                    content of
-                                    a page when looking at its layout. The point of using Lorem Ipsum is that it has
-                                    a
-                                    more-or-less normal distribution of letters, as opposed to using 'Content here,
-                                    content
-                                    here', making it look like readable English.
-                                </p>
-                            </blockquote>
-                            <h5 class="text-light text-uppercase font-weight-bold mb-3">variable_one</h5>
-                            <ul class="list-inline mb-5">
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="carousel-item text-center">
-                            <img src="https://placehold.co/140x200" class="img-fluid rounded-circle m-5" width="150">
-                            <blockquote class="blockquote text-white">
-                                <p class="mb-5">
-                                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Beatae necessitatibus
-                                    quam fugit. Atque ab iste delectus dolorem natus animi tenetur fugit quod quam
-                                    dolore!
-                                </p>
-                            </blockquote>
-                            <h5 class="text-light text-uppercase font-weight-bold mb-3">variable_two</h5>
-                            <ul class="list-inline mb-5">
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="carousel-item text-center">
-                            <img src="https://placehold.co/140x200" class="img-fluid rounded-circle m-5" width="150">
-                            <blockquote class="blockquote text-white">
-                                <p class="mb-5">
-                                    Lorem ipsum dolor sit amet Quisquam, nesciunt quidem incidunt magnam dolor
-                                    ducimus, praesentium ea voluptates.
-                                </p>
-                            </blockquote>
-                            <h5 class="text-light text-uppercase font-weight-bold mb-3">variable_three</h5>
-                            <ul class="list-inline mb-5">
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                                <li class="list-inline-item">
-                                    <i class="bi bi-star-fill text-warning"></i>
-                                </li>
-                            </ul>
+            <!-- end-of-title -->
+            <div class="row">
+                <div class="col-lg-4 col-sm-6 my-5">
+                    <div class="card border-0 card-show">
+                        <img src="../../../../public/images/collectionProp1.jpg" class="card-img">
+                        <div class="card-img-overlay">
+                            <h5 class="text-white text-uppercase font-weight-bold p-2 heading">
+                                nature photography
+                            </h5>
                         </div>
                     </div>
-
+                </div>
+                <div class="col-lg-4 col-sm-6 my-5">
+                    <div class="card border-0 card-show">
+                        <img src="../../../../public/images/collectionProp2.jpg" class="card-img">
+                        <div class="card-img-overlay">
+                            <h5 class="text-white text-uppercase font-weight-bold p-2 heading">
+                                wedding photography
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 my-5">
+                    <div class="card border-0 card-show">
+                        <img src="../../../../public/images/collectionProp3.jpg" class="card-img">
+                        <div class="card-img-overlay">
+                            <h5 class="text-white text-uppercase font-weight-bold p-2 heading">
+                                party photography
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 my-5">
+                    <div class="card border-0 card-show">
+                        <img src="../../../../public/images/collectionProp4.jpg" class="card-img">
+                        <div class="card-img-overlay">
+                            <h5 class="text-white text-uppercase font-weight-bold p-2 heading">
+                                business photography
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 my-5">
+                    <div class="card border-0 card-show">
+                        <img src="../../../../public/images/collectionProp5.jpg" class="card-img">
+                        <div class="card-img-overlay">
+                            <h5 class="text-white text-uppercase font-weight-bold p-2 heading">
+                                fashion photography
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 my-5">
+                    <div class="card border-0 card-show">
+                        <img src="../../../../public/images/collectionProp6.jpg" class="card-img">
+                        <div class="card-img-overlay">
+                            <h5 class="text-white text-uppercase font-weight-bold p-2 heading">
+                                family photography
+                            </h5>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
     </section>
     <!-- end-of-collection -->
-    <!-- start of gallery -->
 <section class="py-3" id="gallery">
         <div class="container-fluid">
             <!-- title -->
@@ -713,25 +691,56 @@
             $(this).addClass('active-item').siblings().removeClass('active-item');
         });
 
-        $(window).scroll(function() {
-            let scrollPosition = $(window).scrollTop();
-            $('.menu-item').each(function() {
-                let section = $(this).attr("href");
-                let target = $(section).offset();
-                if(!target) {
-                    return;
-                }
-                let sectionTop = target.top;
-                let sectionHeight = $(section).outerHeight();
-                if(
-                    scrollPosition >= sectionTop - 100 &&
-                    scrollPosition < sectionTop + sectionHeight - 100
-                ) {
-                    $('.menu-item').removeClass('nav-active');
-                    $(this).addClass('nav-active');
-                }
-            });
-        })
+
+        $(window).on('scroll', function () {
+    let scrollPosition = $(window).scrollTop() + 150;
+
+    $('.menu-item').removeClass('nav-active');
+
+    $('.menu-item').each(function () {
+        let sectionId = $(this).attr('href');
+
+        if (!sectionId || sectionId === '#') {
+            return;
+        }
+
+        let section = $(sectionId);
+
+        if (!section.length) {
+            return;
+        }
+
+        let sectionTop = section.offset().top;
+        let sectionBottom = sectionTop + section.outerHeight();
+
+        if (
+            scrollPosition >= sectionTop &&
+            scrollPosition < sectionBottom
+        ) {
+            $('.menu-item[href="' + sectionId + '"]').addClass('nav-active');
+        }
+    });
+});
+
+        // $(window).scroll(function() {
+        //     let scrollPosition = $(window).scrollTop();
+        //     $('.menu-item').each(function() {
+        //         let section = $(this).attr("href");
+        //         let target = $(section).offset();
+        //         if(!target) {
+        //             return;
+        //         }
+        //         let sectionTop = target.top;
+        //         let sectionHeight = $(section).outerHeight();
+        //         if(
+        //             scrollPosition >= sectionTop - 100 &&
+        //             scrollPosition < sectionTop + sectionHeight - 100
+        //         ) {
+        //             $('.menu-item').removeClass('nav-active');
+        //             $(this).addClass('nav-active');
+        //         }
+        //     });
+        // })
     });
 </script>
 
