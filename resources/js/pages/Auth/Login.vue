@@ -2,139 +2,187 @@
 <template>
     <Head title="Login" />
 
-    <div class="min-vh-100 d-flex align-items-center justify-content-center bg-primary p-4">
+    <div class="container">
+        <div class="row justify-content-center align-items-center min-vh-100">
 
-        <div class="w-100" style="max-width: 420px;">
+            <div class="col-md-6 col-lg-4">
 
-            <!-- Logo -->
-            <Logo
-                class="d-block mx-auto mb-4"
-                height="50"
-            />
+                <div class="card shadow border-0">
 
-            <!-- Login Form -->
-            <form
-                @submit.prevent="login"
-                class="card border-0 shadow-lg overflow-hidden"
-            >
+                    <div class="card-body p-4">
 
-                <div class="card-body p-4 p-md-5">
+                        <h2 class="text-center mb-2">
+                            Welcome Back!
+                        </h2>
 
-                    <h2 class="text-center fw-bold mb-3">
-                        Welcome Back!
-                    </h2>
+                        <p class="text-center text-muted mb-4">
+                            Please login to your account
+                        </p>
 
-                    <hr class="mx-auto mb-4 opacity-50" style="width: 80px;">
+                        <form @submit.prevent="login">
 
-                    <!-- Email -->
-                    <div class="mb-4">
-                        <label for="email" class="form-label">
-                            Email
-                        </label>
+                            <!-- Email -->
+                            <div class="mb-3">
 
-                        <input
-                            id="email"
-                            v-model="form.email"
-                            type="email"
-                            class="form-control"
-                            :class="{ 'is-invalid': form.errors.email }"
-                            placeholder="Enter your email"
-                            autofocus
-                            autocapitalize="off"
-                        />
+                                <label for="email" class="form-label">
+                                    Email Address
+                                </label>
 
-                        <div v-if="form.errors.email" class="invalid-feedback">
-                            {{ form.errors.email }}
-                        </div>
-                    </div>
+                                <input
+                                    id="email"
+                                    v-model="form.email"
+                                    type="email"
+                                    class="form-control"
+                                    :class="{ 'is-invalid': form.errors.email }"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    autofocus
+                                    required
+                                >
 
-                    <!-- Password -->
-                    <div class="mb-4">
-                        <label for="password" class="form-label">
-                            Password
-                        </label>
+                                <div
+                                    v-if="form.errors.email"
+                                    class="invalid-feedback"
+                                >
+                                    {{ form.errors.email }}
+                                </div>
 
-                        <input
-                            id="password"
-                            v-model="form.password"
-                            type="password"
-                            class="form-control"
-                            :class="{ 'is-invalid': form.errors.password }"
-                            placeholder="Enter your password"
-                        />
+                            </div>
 
-                        <div v-if="form.errors.password" class="invalid-feedback">
-                            {{ form.errors.password }}
-                        </div>
-                    </div>
+                            <!-- Password -->
+                            <div class="mb-3">
 
-                    <!-- Remember Me -->
-                    <div class="form-check mb-3">
-                        <input
-                            id="remember"
-                            v-model="form.remember"
-                            class="form-check-input"
-                            type="checkbox"
-                        />
+                                <label for="password" class="form-label">
+                                    Password
+                                </label>
 
-                        <label class="form-check-label" for="remember">
-                            Remember Me
-                        </label>
+                                <input
+                                    id="password"
+                                    v-model="form.password"
+                                    type="password"
+                                    class="form-control"
+                                    :class="{ 'is-invalid': form.errors.password }"
+                                    placeholder="Enter your password"
+                                    autocomplete="current-password"
+                                    required
+                                >
+
+                                <div
+                                    v-if="form.errors.password"
+                                    class="invalid-feedback"
+                                >
+                                    {{ form.errors.password }}
+                                </div>
+
+                            </div>
+
+                            <!-- Remember & Forgot Password -->
+                            <div class="d-flex justify-content-between mb-3">
+
+                                <div class="form-check">
+
+                                    <input
+                                        id="remember"
+                                        v-model="form.remember"
+                                        type="checkbox"
+                                        class="form-check-input"
+                                    >
+
+                                    <label
+                                        class="form-check-label"
+                                        for="remember"
+                                    >
+                                        Remember me
+                                    </label>
+
+                                </div>
+
+                                <a
+                                    href="/forgot-password"
+                                    class="text-decoration-none"
+                                >
+                                    Forgot Password?
+                                </a>
+
+                            </div>
+
+                            <!-- Login Button -->
+                            <button
+                                type="submit"
+                                class="btn btn-primary w-100"
+                                :disabled="form.processing"
+                            >
+                                <span
+                                    v-if="form.processing"
+                                    class="spinner-border spinner-border-sm me-2"
+                                    role="status"
+                                ></span>
+
+                                {{ form.processing ? 'Logging in...' : 'Login' }}
+
+                            </button>
+
+                        </form>
+
+                        <!-- Signup -->
+                        <p class="text-center mt-4 mb-0">
+
+                            Don't have an account?
+
+                            <a
+                                href="/register"
+                                class="text-decoration-none"
+                            >
+                                Sign up
+                            </a>
+
+                        </p>
+
                     </div>
 
                 </div>
 
-                <!-- Submit Button -->
-                <div class="card-footer bg-light border-top p-3 d-flex justify-content-end">
-
-                    <button
-                        type="submit"
-                        class="btn btn-primary px-4"
-                        :disabled="form.processing"
-                    >
-                        <span
-                            v-if="form.processing"
-                            class="spinner-border spinner-border-sm me-2"
-                            role="status"
-                        ></span>
-
-                        {{ form.processing ? 'Logging in...' : 'Login' }}
-                    </button>
-
-                </div>
-
-            </form>
+            </div>
 
         </div>
-
     </div>
+
 </template>
 
 <script>
-import { Head, useForm } from '@inertiajs/vue3'
-import Logo from '@/Shared/Logo.vue'
+import { Head } from '@inertiajs/vue3'
 
 export default {
+
     components: {
-        Head,
-        Logo,
+        Head
     },
 
-    setup() {
-        const form = useForm({
-            email: 'johndoe@example.com',
-            password: 'secret',
-            remember: false,
-        })
-
-        function login() {
-            form.post('/login')
-        }
-
+    data() {
         return {
-            form,
-            login,
+
+            form: this.$inertia.form({
+
+                email: 'johndoe@example.com',
+
+                password: 'secret',
+
+                remember: false,
+
+            })
+
         }
     },
+
+    methods: {
+
+        login() {
+
+            this.form.post('/login')
+
+        }
+
+    }
+
 }
 </script>

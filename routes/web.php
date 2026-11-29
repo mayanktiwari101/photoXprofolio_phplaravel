@@ -12,7 +12,19 @@ Route::get('/', function () {
 
 });
 
-Route::get('/login', [AuthenicatedSessionController::class, 'create']);
+
+//for Auth
+Route::get('login', [AuthenicatedSessionController::class, 'create'])
+    ->name('login')
+    ->middleware('guest');
+
+Route::post('login', [AuthenicatedSessionController::class, 'store'])
+    ->name('login.store')
+    ->middleware('guest');
+
+
+
+//for dummy
 Route::get('/home', function () {
     return Inertia::render('Home/Home');
 });
