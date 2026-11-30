@@ -21,7 +21,7 @@
 
       <!-- Main Content -->
       <main class="flex-1 p-8 bg-gray-100">
-
+        <main-menu />
         <!-- Page Content -->
         <slot />
 
@@ -33,11 +33,13 @@
 </template>
 
 <script>
-import { Link } from '@inertiajs/vue3'
+import { Link } from '@inertiajs/vue3';
+import MainMenu from '@/Shared/MainMenu.vue';
 
 export default {
   components: {
     Link,
+    MainMenu,
   },
 }
 </script>

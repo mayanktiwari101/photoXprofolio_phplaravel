@@ -30,7 +30,7 @@ Route::get('/', function () {
 });
 
 //for this
-Route::get('/test', function () {
+Route::get('/dashboardtest', function () {
     return Inertia::render('Dashboard/Index');
 });
 

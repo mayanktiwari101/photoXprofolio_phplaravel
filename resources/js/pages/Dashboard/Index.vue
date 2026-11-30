@@ -1,7 +1,8 @@
 <template>
     <div>
         <Head title="Dashboard" />
-        <h1 class="display-2 fw-bold">Hey there! Welcome to pi</h1>
+        <h1 class="display-2 fw-bold">Dashboard</h1>
+        <p class="mb-8">Hey there! Welecome to PI CRM, a demo app designed to help illustrate</p>
     </div>
 </template>
 
