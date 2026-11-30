@@ -16,10 +16,10 @@
           <li><Link href="/home">Users</Link></li>
           <li><Link href="/home">Settings</Link></li>
 
-          <li v-if="auth.user">
-            Account ID: {{ auth.user.account.id }}
+          <li class="text-dark" v-if="auth">
+            Account ID: {{ auth.name }}
           </li>
-          <pre>{{ JSON.stringify(auth, null, 2) }}</pre>
+          <pre class="text-dark">{{ JSON.stringify(auth, null, 2) }}</pre>
 
 
         </ul>

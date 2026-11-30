@@ -41,13 +41,7 @@ class HandleInertiaRequests extends Middleware
                 return [
                     "id" => $user?->id,
                     "name" => $user?->name,
-
-                    "account" => $user?->account
-                        ? [
-                            "id" => $user->account->id,
-                            "name" => $user->account->name,
-                        ]
-                        : null,
+                    "email" => $user?->email,
                 ];
             },
         ]);
