@@ -29,6 +29,13 @@ Route::get('/', function () {
     return Inertia::render('Home/Home');
 });
 
+//for this
+Route::get('/test', function () {
+    return Inertia::render('Dashboard/Index');
+});
+
+
+
 //for dummy
 Route::get('/home', function () {
     return Inertia::render('Home/Home');
