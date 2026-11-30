@@ -24,6 +24,11 @@ Route::post('login', [AuthenicatedSessionController::class, 'store'])
 
 
 
+
+Route::get('/', function () {
+    return Inertia::render('Home/Home');
+});
+
 //for dummy
 Route::get('/home', function () {
     return Inertia::render('Home/Home');
