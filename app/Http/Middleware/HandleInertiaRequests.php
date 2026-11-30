@@ -1,5 +1,4 @@
 <?php
-
 namespace App\Http\Middleware;
 
 use Illuminate\Http\Request;
@@ -14,7 +13,7 @@ class HandleInertiaRequests extends Middleware
      *
      * @var string
      */
-    protected $rootView = 'app';
+    protected $rootView = "app";
 
     /**
      * Determines the current asset version.
@@ -35,9 +34,22 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
-        return [
-            ...parent::share($request),
-            //
-        ];
+        return array_merge(parent::share($request), [
+            "auth" => function () use ($request) {
+                $user = $request->user();
+
+                return [
+                    "id" => $user?->id,
+                    "name" => $user?->name,
+
+                    "account" => $user?->account
+                        ? [
+                            "id" => $user->account->id,
+                            "name" => $user->account->name,
+                        ]
+                        : null,
+                ];
+            },
+        ]);
     }
 }
