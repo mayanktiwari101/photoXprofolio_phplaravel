@@ -23,20 +23,14 @@ Route::post('login', [AuthenicatedSessionController::class, 'store'])
     ->middleware('guest');
 
 
+//Dashboard
+Route::get('/dashboardtest', function () {
+    return Inertia::render('Dashboard/Index');
+})->name('dashboard')->middleware('auth');
+
+
 
 
 Route::get('/', function () {
     return Inertia::render('Home/Home');
-});
-
-//for this
-Route::get('/dashboardtest', function () {
-    return Inertia::render('Dashboard/Index');
-});
-
-
-
-//for dummy
-Route::get('/home', function () {
-    return Inertia::render('Home/Home');
-});
+})->name('home')->middleware('auth');
