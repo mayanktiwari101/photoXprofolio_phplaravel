@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 use App\Http\Controllers\Auth\AuthenicatedSessionController;
+use App\Http\Controllers\UserController;
 
 Route::get('/', function () {
 
@@ -21,6 +22,12 @@ Route::get('login', [AuthenicatedSessionController::class, 'create'])
 Route::post('login', [AuthenicatedSessionController::class, 'store'])
     ->name('login.store')
     ->middleware('guest');
+
+
+// Users
+Route::get('users', [UserController::class, 'index'])
+->name('users')
+->middleware('auth');
 
 
 //Dashboard

@@ -124,9 +124,8 @@
 </template>
 
 <script>
-import { Link } from '@inertiajs/vue3';
+import { Head, Link, usePage } from '@inertiajs/vue3';
 import MainMenu from '@/Shared/MainMenu.vue';
-import {usePage} from '@inertiajs/vue3';
 import Dropdown from '@/Shared/Dropdown.vue';
 
 export default {
@@ -140,8 +139,8 @@ export default {
     auth: Object,
   },
 
-  mounted() {
-    console.log('All Inertia Props:', usePage().props);
-  }
+  // mounted() {
+  //   console.log('All Inertia Props:', usePage().props);
+  // }
 }
 </script>
