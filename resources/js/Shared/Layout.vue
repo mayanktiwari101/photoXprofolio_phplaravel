@@ -112,7 +112,7 @@
             class="flex-grow-1 px-3 py-4 p-md-5 overflow-auto"
             scroll-region
           >
-            <flash-messages />
+            <!-- <flash-messages /> -->
             <slot />
           </div>
 
@@ -139,8 +139,8 @@ export default {
     auth: Object,
   },
 
-  // mounted() {
-  //   console.log('All Inertia Props:', usePage().props);
-  // }
+  mounted() {
+    console.log('All Inertia Props:', usePage().props);
+  }
 }
 </script>
