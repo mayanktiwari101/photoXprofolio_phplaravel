@@ -3,7 +3,9 @@
     <!-- Main White Container with Shadow & Rounded Corners -->
     <div class="d-flex w-100 bg-white rounded shadow-sm">
       <!-- Filter Dropdown -->
-      <div class="dropdown">
+
+      <dropdown class="dropdown">
+        <template #default>
         <button
           class="btn btn-white h-100 px-3 px-md-4 border-0 border-end rounded-0 rounded-start d-flex align-items-center text-secondary"
           type="button"
@@ -21,11 +23,13 @@
             <path d="M239.998 239.999L0 0h961.243L721.246 240c-131.999 132-240.28 240-240.624 239.999-.345-.001-108.625-108.001-240.624-240z" />
           </svg>
         </button>
-
+        </template>
+        <template #dropdown>
         <div class="dropdown-menu mt-2 px-4 py-3 bg-white rounded shadow border-0" style="min-width: 260px;">
           <slot />
         </div>
-      </div>
+        </template>
+      </dropdown>
 
       <!-- Search Input -->
       <input
@@ -51,7 +55,7 @@
 </template>
 
 <script>
-import Dropdown  from '@/Shared/Dropdown.vue';
+import Dropdown from '@/Shared/Dropdown.vue'
 export default {
   components: {
     Dropdown,

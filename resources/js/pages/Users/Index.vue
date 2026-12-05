@@ -13,17 +13,18 @@
   <label class="form-label text-secondary">Status:</label>
 <label class="form-label text-secondary">Role:</label>
 <select v-model="form.role" class="form-select mt-1 w-100">
-  <option :value="null">All</option>
+  <option :value="null" />
   <option value="user">User</option>
   <option value="owner">Owner</option>
 </select>
 
 <label class="form-label mt-3 text-secondary">Trashed:</label>
 <select v-model="form.trashed" class="form-select mt-1 w-100">
-  <option :value="null">All</option>
+  <option :value="null"/>
   <option value="with">With Trashed</option>
   <option value="only">Only Trashed</option>
-</select></search-filter>
+</select>
+</search-filter>
 
       <Link class="btn btn-primary text-nowrap" href="/users/create">
         <span>Create</span>
@@ -55,12 +56,12 @@
                   alt=""
                 />
                 <span>{{ user.name }}</span>
-                <icon
+                <!-- <icon
                   v-if="user.deleted_at"
                   name="trash"
                   class="flex-shrink-0 ms-2 text-secondary"
                   style="width: 12px; height: 12px; fill: currentColor;"
-                />
+                /> -->
               </Link>
             </td>
 
@@ -90,11 +91,11 @@
                 :href="`/users/${user.id}/edit`"
                 tabindex="-1"
               >
-                <icon
+                <!-- <icon
                   name="cheveron-right"
                   class="d-block"
                   style="width: 24px; height: 24px; fill: currentColor;"
-                />
+                /> -->
               </Link>
             </td>
           </tr>
